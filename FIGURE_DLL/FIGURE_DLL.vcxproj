@@ -33,7 +33,6 @@
     <ClInclude Include="TASK3_Triangle.h" />
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="FIGURE.cpp" />
     <ClCompile Include="TASK3_Equilateral_triangle.cpp" />
     <ClCompile Include="TASK3_Exception.cpp" />
     <ClCompile Include="TASK3_Figure.cpp" />

@@ -53,9 +53,6 @@
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="FIGURE.cpp">
-      <Filter>Исходные файлы</Filter>
-    </ClCompile>
     <ClCompile Include="TASK3_Equilateral_triangle.cpp">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
