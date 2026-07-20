@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../FIGURE_CLIENT/FIGURE_CLIENT.vcxproj" Id="8f36e89e-dc9e-4a16-ba3e-5a3e38d249b0" />
+  <Project Path="FIGURE_DLL.vcxproj" Id="3bd325f4-2512-4ac9-b81c-f73efe9025e9" />
+</Solution>
